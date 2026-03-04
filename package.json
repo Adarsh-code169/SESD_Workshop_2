@@ -23,6 +23,6 @@
     "typescript": "^5.9.3"
   },
   "bin": {
-    "mausi": "./dist/badmosh.js"
+    "mausi": "./dist/mausi.js"
   }
 }
